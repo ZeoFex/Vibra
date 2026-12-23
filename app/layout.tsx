@@ -5,6 +5,7 @@ import { AuthProvider, PlayerProvider } from "@/lib/contexts/app-context";
 import { PlaylistProvider } from "@/lib/contexts/playlist-context";
 import { ArtistAuthProvider } from "@/lib/contexts/artist-auth-context";
 import { ArtistUploadProvider } from "@/lib/contexts/artist-upload-context";
+import { BrowserErrorReporter } from "@/components/monitoring/browser-error-reporter";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -49,6 +50,7 @@ export default function RootLayout({
             </ArtistUploadProvider>
           </ArtistAuthProvider>
         </AuthProvider>
+        <BrowserErrorReporter />
       </body>
     </html>
   );
