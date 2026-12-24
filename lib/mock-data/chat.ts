@@ -90,7 +90,7 @@ export const initialCommunityMessages: ChatMessage[] = [
     senderName: socialProfiles[4].name,
     senderAvatar: socialProfiles[4].avatar,
     senderUsername: socialProfiles[4].username,
-    content: "Just discovered Aria Nova — where has this artist been all my life?",
+    content: "Just discovered Aria Nova. Where has this artist been all my life?",
     createdAt: "2026-06-06T10:30:00Z",
   },
   {

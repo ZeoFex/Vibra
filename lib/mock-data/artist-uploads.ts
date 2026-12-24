@@ -7,7 +7,7 @@ export const seedArtistUploads: ArtistUpload[] = [
     artistName: "Kofi Wave",
     albumTitle: "Debut EP",
     genre: "Afrobeats",
-    about: "A love letter to late-night drives through Accra — warm guitars and coastal rhythms.",
+    about: "A love letter to late-night drives through Accra, with warm guitars and coastal rhythms.",
     producers: "Kofi Wave, DJ Mensah",
     songwriters: "Kofi Wave",
     featuredArtists: "Ama Serwa",

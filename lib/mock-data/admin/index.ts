@@ -123,7 +123,7 @@ export const artistApplications: ArtistApplication[] = [
     ],
     status: "verified",
     submittedAt: "2026-05-20T12:00:00Z",
-    adminNotes: ["Fully verified — excellent documentation"],
+    adminNotes: ["Fully verified, documents all in order"],
     history: [
       { action: "Application submitted", by: "Artist", at: "2026-05-20T12:00:00Z" },
       { action: "Approved", by: "Jordan Blake", at: "2026-05-22T10:00:00Z" },
@@ -188,7 +188,7 @@ export const moderationReports: ModerationReport[] = [
   {
     id: "rep-1",
     type: "copyright",
-    target: "Unauthorized Upload — 'Blinding Lights'",
+    target: "Unauthorized upload: 'Blinding Lights'",
     targetId: "song-fake-1",
     reportedBy: "Universal Music Group",
     reason: "Copyright infringement",
@@ -238,7 +238,7 @@ export const moderationReports: ModerationReport[] = [
 export const supportTickets: SupportTicket[] = [
   {
     id: "ticket-1",
-    subject: "Cannot upload song — file keeps failing",
+    subject: "Cannot upload song, file keeps failing",
     category: "upload",
     submitter: "Kofi Wave",
     submitterEmail: "kofi@music.com",
@@ -262,7 +262,7 @@ export const supportTickets: SupportTicket[] = [
     messages: [
       { id: "m2", from: "Sarah Chen", content: "I was charged $9.99 twice on June 5th.", isInternal: false, createdAt: "2026-06-05T14:00:00Z" },
       { id: "m3", from: "Jordan Blake", content: "Looking into this with our payment provider.", isInternal: false, createdAt: "2026-06-05T16:00:00Z" },
-      { id: "m4", from: "Jordan Blake", content: "Stripe shows duplicate webhook — refund initiated.", isInternal: true, createdAt: "2026-06-05T16:30:00Z" },
+      { id: "m4", from: "Jordan Blake", content: "Stripe shows duplicate webhook. Refund started.", isInternal: true, createdAt: "2026-06-05T16:30:00Z" },
     ],
   },
   {

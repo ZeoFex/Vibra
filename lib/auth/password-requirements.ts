@@ -14,17 +14,17 @@ export const passwordRequirements: PasswordRequirement[] = [
   },
   {
     id: "lowercase",
-    label: "One lowercase letter (a–z)",
+    label: "One lowercase letter (a to z)",
     test: (password) => /[a-z]/.test(password),
   },
   {
     id: "uppercase",
-    label: "One uppercase letter (A–Z)",
+    label: "One uppercase letter (A to Z)",
     test: (password) => /[A-Z]/.test(password),
   },
   {
     id: "number",
-    label: "One number (0–9)",
+    label: "One number (0 to 9)",
     test: (password) => /\d/.test(password),
   },
   {
