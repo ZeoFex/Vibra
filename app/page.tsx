@@ -15,22 +15,22 @@ const features = [
   {
     icon: null,
     title: "Vibra AI",
-    description: "Smart recommendations that learn your taste and mood.",
+    description: "Suggestions based on what you play.",
   },
   {
     icon: Music,
-    title: "Unlimited Library",
-    description: "Millions of songs, albums, and artists at your fingertips.",
+    title: "Music library",
+    description: "Browse songs, albums and artists, including music that artists upload to Vibra.",
   },
   {
     icon: Headphones,
-    title: "Premium Audio",
-    description: "Crystal-clear high-fidelity streaming for audiophiles.",
+    title: "Hi-Fi audio",
+    description: "Higher quality streaming on Premium.",
   },
   {
     icon: Zap,
-    title: "Instant Playlists",
-    description: "AI-generated playlists for every moment and activity.",
+    title: "AI playlists",
+    description: "Ask for a playlist for a workout, a drive or a quiet evening.",
   },
 ];
 
@@ -102,7 +102,7 @@ export default function LandingPage() {
             Everything you need
           </h2>
           <p className="mb-16 text-center text-white/50">
-            A premium music experience built for the modern listener
+            What you get with Vibra
           </p>
           <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {features.map(({ icon: Icon, title, description }) => (
@@ -128,11 +128,11 @@ export default function LandingPage() {
           <div className="flex-1">
             <p className="mb-2 text-sm font-medium text-violet-400">Vibra AI</p>
             <h2 className="mb-4 text-3xl font-bold md:text-4xl">
-              Your personal music curator
+              Ask Vibra AI
             </h2>
             <p className="mb-6 text-white/60">
-              Ask Vibra AI to generate playlists, discover similar tracks, or find
-              the perfect music for any mood. It learns from every listen.
+              Ask for a playlist, find tracks like the one you are playing, or
+              pick music for a mood. Suggestions get better as you listen.
             </p>
             <div className="space-y-3">
               {["Generate a workout playlist", "Create a chill evening mix", "Songs similar to this track"].map((prompt) => (
@@ -148,8 +148,8 @@ export default function LandingPage() {
             <div className="absolute inset-0 bg-gradient-to-br from-violet-600/30 to-fuchsia-600/20" />
             <div className="relative flex h-full flex-col items-center justify-center p-8 text-center">
               <VibraLogo size={56} className="mb-4 h-14 w-14 rounded-2xl" />
-              <p className="text-lg font-medium">AI-Powered Discovery</p>
-              <p className="mt-2 text-sm text-white/50">Personalized for your unique taste</p>
+              <p className="text-lg font-medium">Playlists on request</p>
+              <p className="mt-2 text-sm text-white/50">Based on what you play</p>
             </div>
           </div>
         </div>

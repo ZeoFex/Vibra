@@ -89,7 +89,7 @@ export default function AdminSubAdminsPage() {
 
       {created && (
         <div className="rounded-xl border border-green-500/30 bg-green-500/10 px-4 py-3 text-sm text-green-300">
-          Reviewer account created for <strong>{created}</strong> — they can sign in at /admin/login
+          Reviewer account created for <strong>{created}</strong>. They can sign in at /admin/login
         </div>
       )}
 

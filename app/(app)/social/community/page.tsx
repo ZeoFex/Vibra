@@ -27,7 +27,7 @@ export default function CommunityChatPage() {
             <h2 className="font-semibold">Vibra Community</h2>
             <p className="flex items-center gap-1 text-xs text-white/40">
               <Users size={12} />
-              Open to all listeners — share your thoughts
+              Open to all listeners. Share your thoughts.
             </p>
           </div>
         </div>

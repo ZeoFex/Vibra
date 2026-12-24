@@ -81,8 +81,8 @@ export async function POST(request: Request) {
         ? "This email is already registered but not verified. We sent a new verification link."
         : "Registration successful. Check your email to verify your account."
       : resent
-        ? "This email is already registered but not verified. Email could not be sent — use the link below if running locally."
-        : "Registration successful. Email could not be sent — use the verification link in server logs if running locally.",
+        ? "This email is already registered but not verified. Email could not be sent. Use the link below if running locally."
+        : "Registration successful. Email could not be sent. Use the verification link in the server logs if running locally.",
     emailSent: emailResult.sent,
     pendingVerification: true,
     resent,

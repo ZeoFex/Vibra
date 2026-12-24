@@ -556,9 +556,9 @@ export function PlayerProvider({ children }: { children: ReactNode }) {
       artwork: [{ src: cover, sizes: "512x512" }],
     });
     navigator.mediaSession.playbackState = state.isPlaying ? "playing" : "paused";
-    document.title = `${song.title} — ${song.artistName}`;
+    document.title = `${song.title} by ${song.artistName}`;
     return () => {
-      document.title = "Vibra — Feel Every Beat";
+      document.title = "Vibra | Music streaming";
     };
   }, [state.currentSong, state.isPlaying]);
 

@@ -43,7 +43,7 @@ export const notifications: Notification[] = [
     id: "notif-1",
     type: "new_release",
     title: "New Release",
-    message: "Luna Eclipse just released a new single — Starlight Remix",
+    message: "Luna Eclipse just released a new single: Starlight Remix",
     read: false,
     createdAt: "2026-06-05T10:30:00Z",
     link: "/artist/artist-1",
