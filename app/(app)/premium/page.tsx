@@ -50,8 +50,8 @@ export default function PremiumPage() {
         </h1>
         <p className="relative mx-auto mt-3 max-w-lg text-white/60">
           {isPremium
-            ? "Enjoy unlimited access to all premium features."
-            : "Unlock the full Vibra experience with unlimited skips, hi-fi audio, and AI-powered playlists."}
+            ? "You have every Premium feature."
+            : "Premium gives you unlimited skips, Hi-Fi audio and Vibra AI playlists."}
         </p>
       </div>
 

@@ -31,7 +31,7 @@ export default function MessagesPage() {
         </div>
         <div className="flex-1">
           <p className="font-semibold">Vibra Community</p>
-          <p className="text-sm text-white/50">Join the public chat — share thoughts with everyone</p>
+          <p className="text-sm text-white/50">Join the public chat and talk with everyone</p>
         </div>
         <ChevronRight size={18} className="text-white/40" />
       </Link>

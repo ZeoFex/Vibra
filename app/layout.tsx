@@ -9,8 +9,8 @@ import { BrowserErrorReporter } from "@/components/monitoring/browser-error-repo
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Vibra — Feel Every Beat",
-  description: "A personalized, immersive, and intelligent music experience.",
+  title: "Vibra | Music streaming",
+  description: "Stream music, follow artists and make playlists with help from Vibra AI.",
 };
 
 export const viewport: Viewport = {
